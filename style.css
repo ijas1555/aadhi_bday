@@ -36,7 +36,7 @@ transform:scale(1.2);
 
 .hero{
 height:100vh;
-background:url("../assets/porsche-911-bg.jpg") center/cover;
+background:url("../assets/gallery/porsche-911-bg.jpg") center/cover;
 position:relative;
 display:flex;
 justify-content:center;
