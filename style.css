@@ -1,0 +1,188 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+background:#050505;
+font-family:'Orbitron',sans-serif;
+color:white;
+overflow-x:hidden;
+}
+
+#loader{
+position:fixed;
+inset:0;
+background:black;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+z-index:9999;
+}
+
+.loader-car{
+font-size:5rem;
+color:#FFD700;
+animation:pulse 1s infinite;
+}
+
+@keyframes pulse{
+50%{
+transform:scale(1.2);
+}
+}
+
+.hero{
+height:100vh;
+background:url("../assets/porsche-911-bg.jpg") center/cover;
+position:relative;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+.overlay{
+position:absolute;
+inset:0;
+background:rgba(0,0,0,.6);
+}
+
+.hero-content{
+position:relative;
+text-align:center;
+z-index:2;
+padding:20px;
+}
+
+.hero h2{
+color:#FFD700;
+letter-spacing:5px;
+margin-bottom:15px;
+}
+
+.hero h1{
+font-size:4rem;
+margin-bottom:20px;
+}
+
+.hero span{
+display:block;
+color:#FFD700;
+}
+
+.hero p{
+max-width:700px;
+line-height:1.8;
+margin:auto;
+}
+
+#startBtn{
+margin-top:30px;
+padding:15px 35px;
+border:none;
+background:#FFD700;
+font-weight:bold;
+cursor:pointer;
+border-radius:50px;
+transition:.3s;
+}
+
+#startBtn:hover{
+transform:scale(1.1);
+box-shadow:0 0 20px #FFD700;
+}
+
+#birthdayMessage{
+padding:100px 20px;
+text-align:center;
+display:none;
+}
+
+#birthdayMessage h2{
+font-size:3rem;
+color:#FFD700;
+margin-bottom:20px;
+}
+
+.gallery-section{
+padding:80px 20px;
+}
+
+.gallery-section h2{
+text-align:center;
+margin-bottom:50px;
+font-size:2.5rem;
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+max-width:1300px;
+margin:auto;
+}
+
+.card{
+height:350px;
+overflow:hidden;
+border-radius:20px;
+border:2px solid #FFD700;
+box-shadow:0 0 20px rgba(255,215,0,.25);
+}
+
+.card img{
+width:100%;
+height:100%;
+object-fit:cover;
+transition:.5s;
+}
+
+.card:hover img{
+transform:scale(1.1);
+}
+
+.message{
+padding:100px 20px;
+text-align:center;
+background:#111;
+}
+
+.message h2{
+font-size:2.8rem;
+margin-bottom:20px;
+color:#FFD700;
+}
+
+.message p{
+max-width:800px;
+margin:auto;
+line-height:1.8;
+}
+
+.confetti{
+position:fixed;
+width:10px;
+height:10px;
+top:-20px;
+animation:fall linear forwards;
+}
+
+@keyframes fall{
+to{
+transform:translateY(110vh) rotate(720deg);
+}
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:2.5rem;
+}
+
+#birthdayMessage h2{
+font-size:2rem;
+}
+
+}
